@@ -86,8 +86,8 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    # move_circle()
-    # move_retangle()
+    move_retangle()
+    move_circle()
     move_triangle()
 
     # break
