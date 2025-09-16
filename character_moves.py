@@ -71,9 +71,9 @@ def move_triangle_right():
 
 
 def move_triangle():
-    # move_triangle_left()
+    move_triangle_left()
     move_triangle_right()
-    # move_bottom()
+    move_bottom()
     print('move triangle')
     pass
 
