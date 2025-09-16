@@ -35,9 +35,9 @@ def move_left():
 
 def move_retangle():
     print('move rectangle')
-    # move_top()
-    # move_right()
-    # move_bottom()
+    move_top()
+    move_right()
+    move_bottom()
     move_left()
     pass
 
