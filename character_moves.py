@@ -54,7 +54,22 @@ def move_circle():
     pass
 
 
+def move_triangle_left():
+    x = 0
+    for y in range(40,560,7):
+        x = x + 5.2
+        draw_boy(x, y)
+    pass
+
+
+def move_triangle_right():
+    pass
+
+
 def move_triangle():
+    move_triangle_left()
+    # move_triangle_right()
+    # move_bottom()
     print('move triangle')
     pass
 
@@ -62,7 +77,7 @@ def move_triangle():
 def draw_boy(x: float, y: float):
     clear_canvas_now()
     boy.draw_now(x, y)
-    delay(0.1)
+    delay(0.05)
 
 
 
