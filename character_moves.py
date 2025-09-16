@@ -63,12 +63,16 @@ def move_triangle_left():
 
 
 def move_triangle_right():
+    x = 400
+    for y in range(560,40,-7):
+        x = x + 5.2
+        draw_boy(x, y)
     pass
 
 
 def move_triangle():
-    move_triangle_left()
-    # move_triangle_right()
+    # move_triangle_left()
+    move_triangle_right()
     # move_bottom()
     print('move triangle')
     pass
