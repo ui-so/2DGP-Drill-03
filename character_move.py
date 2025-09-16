@@ -10,9 +10,17 @@ def move_retangle():
 
 
 def move_circle():
-    clear_canvas_now()
-    boy.draw_now(400,300)
-    delay(0.1)
+    r=200
+    for degree in range(0, 360):
+        x = r*math.cos(math.radians(degree)) +400
+        y = r*math.sin(math.radians(degree)) +300
+
+        clear_canvas_now()
+        boy.draw_now(x,y)
+        delay(0.1)
+
+
+
     print('move circle')
     pass
 
@@ -21,5 +29,6 @@ while True:
     move_circle()
     move_retangle()
 
+    break
 
 close_canvas()
